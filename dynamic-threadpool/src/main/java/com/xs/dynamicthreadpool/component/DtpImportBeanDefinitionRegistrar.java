@@ -20,7 +20,7 @@ import java.util.Objects;
 
 
 @Slf4j
-public class DtpImportBeanDefinitionRegistrar implements ImportBeanDefinitionRegistrar, EnvironmentAware, BeanNameAware {
+public class DtpImportBeanDefinitionRegistrar implements ImportBeanDefinitionRegistrar, EnvironmentAware {
     private Environment environment;
 
     @Override
@@ -48,8 +48,4 @@ public class DtpImportBeanDefinitionRegistrar implements ImportBeanDefinitionReg
         this.environment = environment;
     }
 
-    @Override
-    public void setBeanName(String s) {
-        System.out.println(s);
-    }
 }
