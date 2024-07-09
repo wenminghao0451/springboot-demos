@@ -13,11 +13,11 @@
 
 #### 特技
 
-1.springboot-realtime-data 实时消息推送demo
-2.timeout 订单超时demo
-3.springboot-realtime-data 消息实时推送
-4. resttemplate-polling  resttemplate连接池
-5.password-encry  密码加密方式
-6.dynamic-threadpool 动态线程池
+-.springboot-realtime-data 实时消息推送demo
+-.timeout 订单超时demo
+-.springboot-realtime-data 消息实时推送
+-. resttemplate-polling  resttemplate连接池
+-.password-encry  密码加密方式
+-.dynamic-threadpool 动态线程池
 
 ### 持续更新中.
