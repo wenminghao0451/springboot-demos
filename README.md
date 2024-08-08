@@ -12,5 +12,7 @@
 - resttemplate-polling  resttemplate连接池
 - password-encry  密码加密方式
 - dynamic-threadpool 动态线程池
+- ssm   ssm示例（mybatis耗时时间）
+- ssm com.tulingxueyuan.file  零拷贝示例
 
 ### 持续更新中.
