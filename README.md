@@ -15,6 +15,6 @@
 - ssm   ssm示例（mybatis耗时时间）
 - ssm com.tulingxueyuan.file  零拷贝示例
 - locks 分布式锁、布隆过滤器示例
-- ex-quicker 文件多线程导出excel
+- ex-quicker 百万数据多线程导出excel
 
 ### 持续更新中.
