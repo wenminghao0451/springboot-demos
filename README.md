@@ -16,5 +16,6 @@
 - ssm com.tulingxueyuan.file  零拷贝示例
 - locks 分布式锁、布隆过滤器示例
 - ex-quicker 百万数据多线程导出excel
+- [Anti-duplicate](Anti-duplicate) 防重复提交统一处理
 
 ### 持续更新中.
