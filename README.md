@@ -14,7 +14,8 @@
 - dynamic-threadpool 动态线程池
 - ssm   ssm示例（mybatis耗时时间）
 - ssm com.tulingxueyuan.file  零拷贝示例
-- locks 分布式锁、布隆过滤器示例
+- locks 分布式锁、布隆过滤器示例   
+  - [TestRedisBitMap.java](locks%2Fsrc%2Ftest%2Fjava%2Fcom%2Ftulingxueyuan%2Fbloomfilter%2FTestRedisBitMap.java)   打卡记录bitmap示例
 - ex-quicker 百万数据多线程导出excel
 - [Anti-duplicate](Anti-duplicate) 防重复提交统一处理
 
