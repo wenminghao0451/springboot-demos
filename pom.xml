@@ -10,6 +10,9 @@
     </parent>
 
     <packaging>pom</packaging>
+    <modules>
+        <module>normal-java</module>
+    </modules>
     <groupId>com.xs</groupId>
     <artifactId>springboot_demos</artifactId>
     <version>0.0.1-SNAPSHOT</version>
