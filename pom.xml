@@ -15,7 +15,7 @@
     </modules>
     <groupId>com.xs</groupId>
     <artifactId>springboot_demos</artifactId>
-    <version>0.0.1-SNAPSHOT</version>
+    <version>xs-1.0.0</version>
     <name>springboot_demos</name>
     <description>springboot_demos</description>
     <dependencies>

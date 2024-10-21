@@ -18,5 +18,8 @@
   - [TestRedisBitMap.java](locks%2Fsrc%2Ftest%2Fjava%2Fcom%2Ftulingxueyuan%2Fbloomfilter%2FTestRedisBitMap.java)   打卡记录bitmap示例
 - ex-quicker 百万数据多线程导出excel
 - [Anti-duplicate](Anti-duplicate) 防重复提交统一处理
-- [web](web)   SpringBoot不停机更新
+- [no-stop](no-stop)   SpringBoot不停机更新
+- [StudentController.java](web%2Fsrc%2Fmain%2Fjava%2Fcn%2Ftulingxueyuan%2Fcontrollers%2FStudentController.java) synchronized怎么锁字符串
+- [springboot-encry](springboot-encry) SpringBoot jar包加密 和 配置文件加密 
+- [Sharding](Sharding) springboot整合sharding-jdbc
 ### 持续更新中.
