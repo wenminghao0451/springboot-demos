@@ -22,4 +22,5 @@
 - [StudentController.java](web%2Fsrc%2Fmain%2Fjava%2Fcn%2Ftulingxueyuan%2Fcontrollers%2FStudentController.java) synchronized怎么锁字符串
 - [springboot-encry](springboot-encry) SpringBoot jar包加密 和 配置文件加密 
 - [Sharding](Sharding) springboot整合sharding-jdbc
+- [javaagent-demo](javaagent-demo)  javaagent示例
 ### 持续更新中.
