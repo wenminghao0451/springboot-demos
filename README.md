@@ -6,21 +6,23 @@
  
 #### 介绍
 
-- springboot-realtime-data 实时消息推送demo
-- timeout 订单超时demo
-- springboot-realtime-data 消息实时推送
-- resttemplate-polling  resttemplate连接池
-- password-encry  密码加密方式
-- dynamic-threadpool 动态线程池
-- ssm   ssm示例（mybatis耗时时间）
-- ssm com.tulingxueyuan.file  零拷贝示例
-- locks 分布式锁、布隆过滤器示例   
+- [springboot-realtime-data](springboot-realtime-data) 实时消息推送demo
+- [timeout](timeout) 订单超时demo
+- [springboot-realtime-data](springboot-realtime-data) 消息实时推送
+- [resttemplate-polling](resttemplate-polling)  resttemplate连接池
+- [password-encry](password-encry) 密码加密方式
+- [dynamic-threadpool](dynamic-threadpool) 动态线程池
+- [ssm](ssm)   ssm示例（mybatis耗时时间）
+  - [file](ssm%2Fsrc%2Fmain%2Fjava%2Fcom%2Ftulingxueyuan%2Ffile)  零拷贝示例
+  - [my](ssm%2Fsrc%2Fmain%2Fjava%2Fcom%2Ftulingxueyuan%2Fpojo%2Fmy) 嵌套查询代替方案
+- [locks](locks) 分布式锁、布隆过滤器示例   
   - [TestRedisBitMap.java](locks%2Fsrc%2Ftest%2Fjava%2Fcom%2Ftulingxueyuan%2Fbloomfilter%2FTestRedisBitMap.java)   打卡记录bitmap示例
-- ex-quicker 百万数据多线程导出excel
+- [ex-quicker](ex-quicker) 百万数据多线程导出excel
 - [Anti-duplicate](Anti-duplicate) 防重复提交统一处理
 - [no-stop](no-stop)   SpringBoot不停机更新
 - [StudentController.java](web%2Fsrc%2Fmain%2Fjava%2Fcn%2Ftulingxueyuan%2Fcontrollers%2FStudentController.java) synchronized怎么锁字符串
 - [springboot-encry](springboot-encry) SpringBoot jar包加密 和 配置文件加密 
 - [Sharding](Sharding) springboot整合sharding-jdbc
 - [javaagent-demo](javaagent-demo)  javaagent示例
+- [qrcode-scan](qrcode-scan) 扫描登录
 ### 持续更新中.
