@@ -8,7 +8,6 @@
 
 - [springboot-realtime-data](springboot-realtime-data) 实时消息推送demo
 - [timeout](timeout) 订单超时demo
-- [springboot-realtime-data](springboot-realtime-data) 消息实时推送
 - [resttemplate-polling](resttemplate-polling)  resttemplate连接池
 - [password-encry](password-encry) 密码加密方式
 - [dynamic-threadpool](dynamic-threadpool) 动态线程池
@@ -25,4 +24,5 @@
 - [Sharding](Sharding) springboot整合sharding-jdbc
 - [javaagent-demo](javaagent-demo)  javaagent示例
 - [qrcode-scan](qrcode-scan) 扫描登录
+- [springboot-statemachine](springboot-statemachine) springboot状态机demo
 ### 持续更新中.
