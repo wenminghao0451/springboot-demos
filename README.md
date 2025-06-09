@@ -25,4 +25,5 @@
 - [javaagent-demo](javaagent-demo)  javaagent示例
 - [qrcode-scan](qrcode-scan) 扫描登录
 - [springboot-statemachine](springboot-statemachine) springboot状态机demo
+- [springboot-batch](springboot-batch)  springboot批处理
 ### 持续更新中.
