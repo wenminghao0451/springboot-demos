@@ -11,7 +11,8 @@
 
     <packaging>pom</packaging>
     <modules>
-        <module>normal-java</module>
+        <!--<module>normal-java</module>-->
+        <module>self-test</module>
     </modules>
     <groupId>com.xs</groupId>
     <artifactId>springboot_demos</artifactId>
